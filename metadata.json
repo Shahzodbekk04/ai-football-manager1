@@ -1,0 +1,6 @@
+{
+  "name": "AI Football Manager",
+  "description": "O'zbek tilidagi interaktiv va dramatik futbol klubi boshqaruvi simulyatori.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
